@@ -1,0 +1,19 @@
+# 密钥
+*.env
+
+# Python
+__pycache__/
+*.py[oc]
+*.egg-info/
+
+# 运行时数据
+milvus_demo.db*
+*.lock
+hf_cache/
+
+# 临时文件
+download_log.txt
+
+# IDE
+.idea
+.vscode
